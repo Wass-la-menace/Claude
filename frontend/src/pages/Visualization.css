@@ -1,0 +1,67 @@
+.viz-stats {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.viz-stat {
+  flex: 1;
+  min-width: 100px;
+  background: white;
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  box-shadow: var(--shadow);
+  border-left: 4px solid;
+  display: flex;
+  flex-direction: column;
+}
+
+.viz-stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.viz-stat-label {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.viz-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  flex-wrap: wrap;
+}
+
+.viz-count {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-left: auto;
+}
+
+.viz-table-wrapper {
+  max-height: calc(100vh - 280px);
+  overflow: auto;
+}
+
+.desc-cell {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.func-cell {
+  text-align: center;
+}
+
+.func-approved { background: rgba(46,125,50,0.04); }
+.func-rejected { background: rgba(198,40,40,0.04); }
